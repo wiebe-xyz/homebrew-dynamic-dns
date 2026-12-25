@@ -1,16 +1,16 @@
 class Whatismyip < Formula
   desc "Simple utility to get your current public IP address"
   homepage "https://github.com/wiebe-xyz/dynamic-dns"
-  version "0.0.25"
+  version "0.0.26"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://webwiebe.nl/brew/whatismyip-darwin-amd64.tar.gz"
-      sha256 "6d59ed8834b0d6bc273e72ac9f665e8008b7ba14221d712d0fc23898371cb72e"
+      sha256 "ff6c4f71033654a36f786eae229a9d9cd5686b1f64ea23c1dd1bba3f409f48dc"
     elsif Hardware::CPU.arm?
       url "https://webwiebe.nl/brew/whatismyip-darwin-arm64.tar.gz"
-      sha256 "9ad6ab5ffb2b5b248edec71c0992f30b30496817a255eb78cb587bbde4e60b43"
+      sha256 "427f9c93ba9cc8a1b3f065e39c4c159bffd85698b490e7789afd20705dfffbdd"
     end
   end
 
